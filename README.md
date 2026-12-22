@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/img/logo.png" width="96" alt="DataSquad">
+<img src="docs/img/banner.jpg" width="100%" alt="DataSquad Suite">
 
 # DataSquad Suite
 
