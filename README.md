@@ -4,7 +4,7 @@
 
 # DataSquad Suite
 
-**Cuatro apps gratis para trabajar con datos. Todo corre en tu computadora.**
+**Cinco apps gratis para trabajar con datos. Todo corre en tu computadora.**
 Tableros con Python, exploración con clics, modelos de IA explicados y un motor de decisiones.
 
 [![Descargar](https://img.shields.io/badge/Descargar%20para%20Windows-0d9488?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/DataSquadOficial/Suite/releases/latest/download/DataSquad-Setup.exe)
@@ -20,7 +20,7 @@ Tableros con Python, exploración con clics, modelos de IA explicados y un motor
 
 </div>
 
-## Las cuatro apps
+## Las cinco apps
 
 <table>
   <tr>
@@ -49,6 +49,14 @@ Tableros con Python, exploración con clics, modelos de IA explicados y un motor
       <h3><img src="docs/img/logo-decide.png" width="24" alt=""> Decide</h3>
       <b>Motor de decisiones.</b><br>
       Arma un flujo con datos, fórmulas, reglas y modelos ONNX. Cada decisión sale con su porqué, paso a paso.
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <img src="docs/img/lab.jpg" alt="DataSquad Lab">
+      <h3><img src="docs/img/logo-lab.png" width="24" alt=""> Lab</h3>
+      <b>Entrena modelos sin programar.</b><br>
+      Mete tu Excel, di qué quieres saber y Lab compara modelos y te explica el resultado. También pronostica, arma redes neuronales y crea chatbots con voz.
     </td>
   </tr>
 </table>

@@ -4,7 +4,7 @@
 
 # DataSquad Suite
 
-**Four free desktop apps for working with data. Everything runs on your computer.**
+**Five free desktop apps for working with data. Everything runs on your computer.**
 Dashboards with Python, click-to-filter exploration, explained ML models and a decision engine.
 
 [![Download](https://img.shields.io/badge/Download%20for%20Windows-0d9488?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/DataSquadOficial/Suite/releases/latest/download/DataSquad-Setup.exe)
@@ -21,6 +21,7 @@ Dashboards with Python, click-to-filter exploration, explained ML models and a d
 | <img src="docs/img/logo-explorer.png" width="22" alt=""> **Associative Data Explorer** | Link many tables and click any value to see what is related and what is left out. Handles 100+ million rows, exports to Excel and Parquet. |
 | <img src="docs/img/logo-cristal.png" width="22" alt=""> **Cristal** | Opens an XGBoost, PMML or Keras model and walks through it tree by tree, with the math, SHAP values and an audit report. |
 | <img src="docs/img/logo-decide.png" width="22" alt=""> **Decide** | Visual decision engine: data, formulas, rules and ONNX models. Every decision comes with a step-by-step reason. |
+| <img src="docs/img/logo-lab.png" width="22" alt=""> **Lab** | Train and compare models without code, forecast, build neural networks and create a talking chatbot. |
 
 - **Your data stays with you.** Everything runs locally. The AI assistant is optional and can be local too, with Ollama.
 - **Works with your agents.** BI and Explorer include an MCP server.
